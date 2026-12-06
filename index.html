@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Korganbek Nurassyl, Information Systems student at KBTU. Education, coursework, projects, interests, and contact details.">
+  <title>Korganbek Nurassyl | Student Portfolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script defer src="./js/i18n.js"></script>
+  <script defer src="./js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" referrerpolicy="no-referrer" crossorigin="anonymous"></script>
+  <script defer id="scroll-trigger" src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" referrerpolicy="no-referrer" crossorigin="anonymous"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#main" data-i18n="initials" data-i18n-label="home" aria-label="Korganbek Nurassyl, home">KN</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n-label="nav.label">
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#interests" data-i18n="nav.interests">Interests</a>
+        <a href="#future-plans" data-i18n="nav.plans">Future plans</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="header-controls">
+        <div class="language-switch" role="group" aria-label="Language" data-i18n-label="language" hidden>
+          <button type="button" data-language="kk" lang="kk" aria-label="Қазақша" aria-pressed="false">KZ</button>
+          <button type="button" data-language="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+          <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" data-i18n-label="theme" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-i18n="menu" hidden>Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="name" data-reading-block data-scene="hero">
+      <div class="hero-masthead">
+        <p class="eyebrow" data-i18n="editorial.portfolio">Student portfolio</p>
+        <span class="masthead-rule" aria-hidden="true"></span>
+        <p class="eyebrow" data-i18n="scenes.university">KBTU</p>
+      </div>
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <h1 id="name"><span data-i18n="editorial.surname">Korganbek</span> <span data-i18n="editorial.givenName">Nurassyl</span></h1>
+          <p class="hero-subtitle" data-i18n="intro.label">Information Systems · KBTU</p>
+          <p class="intro" data-reveal data-i18n="intro.description">I study Information Systems at Kazakh-British Technical University (KBTU) in Almaty. I like breaking a problem into smaller parts and figuring out how those parts should fit together. Drawing gives me a different way to pay attention, especially to how small choices change what someone sees first. In my software projects, I bring both habits to practical questions, from organizing code to making a web page easier to use.</p>
+          <a class="editorial-link" href="#education" data-i18n="editorial.explore">Explore the portfolio</a>
+        </div>
+        <div class="hero-art">
+          <div class="hero-accent" aria-hidden="true"></div>
+          <div class="hero-photo">
+            <img src="./assets/images/profile.jpg" width="585" height="780" decoding="async" fetchpriority="high" alt="Portrait of Korganbek Nurassyl" data-i18n-alt="images.profile">
+          </div>
+          <span class="hero-orbit" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="chapter shell" aria-labelledby="education-title" tabindex="-1" data-reading-block data-scene="education">
+      <div class="chapter-heading">
+        <span class="chapter-index" aria-hidden="true">01</span>
+        <h2 id="education-title" data-i18n="nav.education">Education</h2>
+      </div>
+      <div class="chapter-layout education-layout">
+        <figure class="photo photo-campus">
+          <div class="photo-perspective">
+            <div class="photo-motion">
+              <div class="photo-frame">
+                <img src="./assets/images/kbtu.jpg" width="1800" height="1200" loading="lazy" decoding="async" alt="The main KBTU building behind a formal flower garden" data-i18n-alt="images.kbtu">
+              </div>
+            </div>
+          </div>
+          <figcaption data-i18n="editorial.campus">KBTU main building · Almaty</figcaption>
+        </figure>
+        <div class="education-copy">
+          <ol class="timeline">
+            <li data-reading-block>
+              <p class="eyebrow"><time datetime="2024">2024</time>–<time datetime="2028">2028</time></p>
+              <h3 data-i18n="education.university">Kazakh-British Technical University (KBTU)</h3>
+              <p data-i18n="education.major">Information Systems</p>
+              <p class="story-copy" data-reveal data-i18n="education.universityNote">My studies center on software engineering, data structures, and databases. I’m bringing those topics together as I learn full-stack development, tracing how a choice in the interface affects the code and data behind it.</p>
+            </li>
+            <li data-reading-block>
+              <p class="eyebrow"><time datetime="2024">2024</time></p>
+              <h3 data-i18n="education.school">School №178</h3>
+              <p data-i18n="education.graduated">High school graduation</p>
+              <p class="story-copy" data-reveal data-i18n="education.schoolNote">At School №178, I built a foundation in mathematics and technology. It shaped how I approach technical problems today: make sense of the problem first, then work through it step by step.</p>
+            </li>
+          </ol>
+          <div class="coursework" data-reading-block>
+            <h3 class="eyebrow" data-i18n="coursework.title">Completed coursework</h3>
+            <ul class="course-list">
+              <li data-reveal>
+                <strong data-i18n="coursework.algorithms">Algorithms &amp; Data Structures</strong>
+                <p data-i18n="coursework.details.algorithms">I learned to choose data structures around the operations a problem needs and to compare algorithms by their time and space costs.</p>
+              </li>
+              <li data-reveal>
+                <strong data-i18n="coursework.engineering">Software Engineering</strong>
+                <p data-i18n="coursework.details.engineering">I practiced turning requirements into smaller, testable parts and making design decisions clear enough for others to review.</p>
+              </li>
+              <li data-reveal>
+                <strong data-i18n="coursework.databases">Databases</strong>
+                <p data-i18n="coursework.details.databases">I learned to model relationships between records, organize data into tables, and use SQL to answer questions about it.</p>
+              </li>
+              <li data-reveal>
+                <strong data-i18n="coursework.oop">Object-Oriented Programming (OOP)</strong>
+                <p data-i18n="coursework.details.oop">I practiced giving classes clear responsibilities and using interfaces to define how different parts of a program interact.</p>
+              </li>
+              <li data-reveal>
+                <strong data-i18n="coursework.math">Discrete Mathematics</strong>
+                <p data-i18n="coursework.details.math">I used logic, sets, and graphs to describe problems precisely and check whether a solution follows from its assumptions.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="chapter feature-chapter" aria-labelledby="projects-title" tabindex="-1" data-reading-block data-scene="projects">
+      <div class="shell">
+        <div class="chapter-heading">
+          <span class="chapter-index" aria-hidden="true">02</span>
+          <h2 id="projects-title" data-i18n="nav.projects">Projects</h2>
+        </div>
+        <div class="chapter-layout projects-layout">
+          <figure class="photo photo-code">
+            <div class="photo-perspective">
+              <div class="photo-motion">
+                <div class="photo-frame">
+                  <img src="./assets/images/laptop-code.jpg" width="1456" height="816" loading="lazy" decoding="async" alt="A laptop displaying code in blue and violet light" data-i18n-alt="images.laptop">
+                </div>
+              </div>
+            </div>
+            <figcaption data-i18n="editorial.code">Inside the code editor</figcaption>
+          </figure>
+          <div class="project-list">
+            <article data-reading-block>
+              <h3 id="oop-title" data-i18n="projects.oopTitle">OOP Project</h3>
+              <p class="story-copy" data-reveal data-i18n="projects.oopDescription">This university project gave me a way to practice object-oriented design beyond individual exercises. I focused on how classes divide responsibilities and how interfaces define what each part of the program can expect from another. Keeping those boundaries clear is the part of clean architecture that stood out to me. It also matters for teamwork, because someone else should be able to understand a component well enough to review or change it.</p>
+              <ul class="tags">
+                <li data-i18n="projects.focus.oop">Object-oriented design</li>
+                <li data-i18n="projects.focus.architecture">Architecture</li>
+              </ul>
+              <a class="editorial-link" id="oop-link" href="https://github.com/Nurs-Hellwaker/OOP-Project" aria-labelledby="oop-link oop-title" data-i18n="projects.repository">View on GitHub</a>
+            </article>
+            <article data-reading-block>
+              <h3 id="almaty-title" data-i18n="projects.almatyTitle">Almaty Guidance (Frontend)</h3>
+              <p class="story-copy" data-reveal data-i18n="projects.almatyDescription">The goal of Almaty Guidance is to make exploring the city easier through a well-structured web interface. My focus is on organizing information so visitors can see where to start, find what they need, and move between parts of the guide. The responsive layout addresses the same task on smaller screens, where clear priorities matter most.</p>
+              <ul class="tags">
+                <li data-i18n="projects.focus.frontend">Frontend</li>
+                <li data-i18n="projects.focus.ui">User interface</li>
+              </ul>
+              <a class="editorial-link" id="almaty-link" href="https://github.com/Nurs-Hellwaker/Frontend-Almaty-guidence" aria-labelledby="almaty-link almaty-title" data-i18n="projects.repository">View on GitHub</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests" class="chapter shell" aria-labelledby="interests-title" tabindex="-1" data-reading-block>
+      <div class="chapter-heading">
+        <span class="chapter-index" aria-hidden="true">03</span>
+        <h2 id="interests-title" data-i18n="nav.interests">Interests</h2>
+      </div>
+      <div class="gallery">
+        <figure class="photo story photo-billiards" data-scene="billiards" data-reading-block>
+          <div class="photo-perspective">
+            <div class="photo-motion">
+              <div class="photo-frame">
+                <img src="./assets/images/billiards.jpg" width="1400" height="980" loading="lazy" decoding="async" alt="A green billiard table with balls beneath hanging lamps" data-i18n-alt="images.billiards">
+              </div>
+            </div>
+          </div>
+          <figcaption>
+            <h3 data-i18n="interests.billiards">Billiards</h3>
+            <p class="story-copy" data-reveal data-i18n="interests.stories.billiards">I enjoy playing billiards with friends because every shot asks for both a plan and a steady hand. I try to picture where the cue ball will end up after the shot, then take the time to get the angle and pace right.</p>
+          </figcaption>
+        </figure>
+        <figure class="photo story photo-volleyball" data-scene="volleyball" data-reading-block>
+          <div class="photo-perspective">
+            <div class="photo-motion">
+              <div class="photo-frame">
+                <img src="./assets/images/volleyball.jpg" width="2048" height="1365" loading="lazy" decoding="async" alt="Volleyball players leaping at the net during an indoor match" data-i18n-alt="images.volleyball">
+              </div>
+            </div>
+          </div>
+          <figcaption>
+            <h3 data-i18n="interests.volleyball">Volleyball</h3>
+            <p class="story-copy" data-reveal data-i18n="interests.stories.volleyball">In volleyball, the next play can change in an instant, so I have to react quickly and stay aware of where my teammates are. I like the energy of the game and the way it keeps me active while asking everyone to work together.</p>
+          </figcaption>
+        </figure>
+        <figure class="photo story photo-drawing" data-scene="drawing" data-reading-block>
+          <div class="photo-perspective">
+            <div class="photo-motion">
+              <div class="photo-frame">
+                <img src="./assets/images/drawing.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="A colorful portrait sketch on paper beside drawing tools" data-i18n-alt="images.drawing">
+              </div>
+            </div>
+          </div>
+          <figcaption>
+            <h3 data-i18n="interests.drawing">Drawing</h3>
+            <p class="story-copy" data-reveal data-i18n="interests.stories.drawing">Sketching and illustration give me room to experiment with visual style. I enjoy noticing how a small change in line or proportion can shift the whole feel of a drawing.</p>
+          </figcaption>
+        </figure>
+        <figure class="photo story photo-gaming" data-scene="gaming" data-reading-block>
+          <div class="photo-perspective">
+            <div class="photo-motion">
+              <div class="photo-frame">
+                <img src="./assets/images/gaming.jpg" width="1200" height="630" loading="lazy" decoding="async" alt="A character in a tactical video game scene" data-i18n-alt="images.gaming">
+                <span class="game-reticle" aria-hidden="true"><span class="reticle-mark"></span></span>
+              </div>
+            </div>
+          </div>
+          <figcaption>
+            <h3 data-i18n="interests.games">Video games</h3>
+            <p class="story-copy" data-reveal data-i18n="interests.stories.games">I enjoy games that reward tactical thinking and coordination, especially when changing plans makes more sense than sticking with the first idea. I also like exploring interactive worlds and seeing what their rules let me do.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="future-plans" class="chapter plans-chapter" aria-labelledby="plans-title" tabindex="-1" data-reading-block data-scene="plans">
+      <span id="plans" class="legacy-anchor" tabindex="-1"></span>
+      <div class="shell">
+        <div class="chapter-heading">
+          <span class="chapter-index" aria-hidden="true">04</span>
+          <h2 id="plans-title" data-i18n="plans.title">Future plans</h2>
+        </div>
+        <div class="chapter-layout plans-layout">
+          <figure class="photo photo-notebook">
+            <div class="photo-perspective">
+              <div class="photo-motion">
+                <div class="photo-frame">
+                  <img src="./assets/images/notebook.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="An open journal with lined and grid pages beside a pencil" data-i18n-alt="images.notebook">
+                </div>
+              </div>
+            </div>
+            <figcaption data-i18n="editorial.journal">Study journal</figcaption>
+          </figure>
+          <div class="plans-copy">
+            <p data-reveal data-i18n="plans.description">My first goal is to graduate from KBTU with a solid grasp of software engineering. I want to deepen that knowledge through real-world projects, where requirements change and design choices have consequences for the people using the software. That experience will help me decide what I want to study in more depth as I prepare to apply for a master’s program.</p>
+            <ol class="goal-list">
+              <li data-i18n="scenes.graduate">Graduate KBTU</li>
+              <li data-i18n="scenes.masters">Master’s Degree</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="chapter shell contact-chapter" aria-labelledby="contact-title" tabindex="-1" data-reading-block>
+      <div class="chapter-heading">
+        <span class="chapter-index" aria-hidden="true">05</span>
+        <h2 id="contact-title" data-i18n="nav.contact">Contact</h2>
+      </div>
+      <p class="contact-intro story-copy" data-i18n="contact.description">If you’d like to talk about a project or exchange ideas about software development, send me an email. My project repositories are on GitHub.</p>
+      <dl class="contact-list">
+        <div>
+          <dt data-i18n="contact.email">Email</dt>
+          <dd><a href="mailto:nurasyl135@gmail.com">nurasyl135@gmail.com</a></dd>
+        </div>
+        <div>
+          <dt data-i18n="github">GitHub</dt>
+          <dd><a href="https://github.com/Nurs-Hellwaker">Nurs-Hellwaker</a></dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-reading-block>
+    <div class="shell footer-inner">
+      <p class="footer-name" data-i18n="name">Korganbek Nurassyl</p>
+      <p data-i18n="privacy">This site does not collect personal visitor data or track visitors.</p>
+    </div>
+  </footer>
+</body>
+</html>
